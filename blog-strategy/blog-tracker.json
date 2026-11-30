@@ -112,7 +112,13 @@
       "evento_calendario": "bc51486668c025b53f11dd819196b259ab2e3e86ff83050b99583e612f51d4b1",
       "correo_aviso": "1a15fe795616ef8d",
       "remitente_correo": "info@carbonbox.app",
-      "nota": "Cambio aprobado por Viviana el21oct2026: sustituye COP31, conservado íntegro en historial_reasignaciones y preparado para Viviana/Noviembre-A. Plazo de revisión esta semana19–25oct. Doc ES real validado/parseado sin errores ni avisos, portada1, autoraLaura. Un correo de prueba recibido eninfo, identificadoLaura, cuerpo yFrom comprobados. Pendiente de revisión/aprobación humana; no publicado ni traducido por esta prueba."
+      "nota": "Cambio aprobado por Viviana el21oct2026: sustituye COP31, conservado íntegro en historial_reasignaciones y preparado para Viviana/Noviembre-A. Plazo de revisión esta semana19–25oct. Doc ES real validado/parseado sin errores ni avisos, portada1, autoraLaura. Un correo de prueba recibido eninfo, identificadoLaura, cuerpo yFrom comprobados. Pendiente de revisión/aprobación humana; no publicado ni traducido por esta prueba. || 30 nov 2026: el doc ES apareció aprobado en su subcarpeta (última edición 26 nov 14:44 UTC). El título cambió a 'GWP del metano: ¿usas los valores correctos en tu huella de carbono? Errata del IPCC y guía del GHG Protocol' y el slug a 'gwp-del-metano-errata-ipcc-ar6' (frase clave 'GWP del metano'). Ficha ES en líneas, autora 'Laura María Bautista Santander', categoría 'Estimación de Huella de Carbono', pero SIN 'Servicio relacionado:'. El ES no tiene ninguna imagen embebida (la portada es solo el enlace de la Opción B, Pexels 6829538, de Kampus Production), así que el importador lo publicaría sin portada. Se avisó de las dos cosas sin tocar el ES. Evento 'Laura · Blog listo para publicar' SIN invitados (eventId ig2hk34ipkdtmq5ia01hvenqlg) y correo a info@carbonbox.app (messageId 1a22e99f722aa34f).",
+      "traduccion_en": {
+        "fileId": "1Ihc3gAcWRQLPsUW8RE3zTXCCyoKLUstDX_Kq2UBmAcE",
+        "viewUrl": "https://docs.google.com/document/d/1Ihc3gAcWRQLPsUW8RE3zTXCCyoKLUstDX_Kq2UBmAcE/edit",
+        "fecha": "2026-11-30T22:35:23Z",
+        "nota": "v1, dentro de la subcarpeta de la entrada. Traducción fiel del ES aprobado: misma estructura, las 4 tablas, las cifras y las referencias. Frase clave EN propia: 'methane GWP'. Slug y categoría iguales al ES y etiquetas de la ficha en español. Se añadió solo 'Servicio relacionado: Estimación de huella de carbono' en la ficha (el validador lo exige), sin enlace nuevo en el cuerpo. Portada cotejada con la exportación HTML de los dos Docs: 0 imágenes en ambos, el mismo enlace de Pexels 6829538 y el mismo crédito (Kampus Production / Pexels), con el alt traducido. validar_ficha.mjs: sin errores; 2 avisos esperados (la frase clave EN no está en el slug compartido; el cuerpo no enlaza /servicios/estimacion, por fidelidad al ES)."
+      }
     },
     {
       "slot": "Noviembre-A",
