@@ -160,10 +160,27 @@
       "evento_calendario": "7r0j9cv6rtilgh29lt1hd43mog",
       "correo_aviso": "1a1df873d762b360",
       "nota": "Generado según calendario editorial (Nov-B, resp. Alejandra); siguiente_slot.mjs: código 0, rotación y calendario coinciden. validar_ficha.mjs sin errores ni avisos antes de subir. H1: 'Greenwashing en empresas: 3 señales de alerta que tus clientes ya están detectando' (se agregó 'en empresas' para incluir la frase clave; el Doc trae una nota por si el equipo prefiere el título original). Categoría 'Estrategia y ESG', autor 'Maria Alejandra Rojas Herrera', servicio relacionado 'Descarbonización y neto cero' (enlazado a /servicios/descarbonizacion). Keyword research: Ubersuggest exige login; volumen y dificultad estimados por SERP. Portada: Pexels 7108697 (Tiger Lily). Subcarpeta 'Noviembre-B — Greenwashing en empresas' en 5_Aprobados_para_publicar. Evento de día completo 'Alejandra · Nueva Entrada de Blog' SIN invitados (@carbonbox.app). Correo a info@carbonbox.app enviado desde info@kimsa.co. No se consultó el cerebro: la entrada no menciona clientes ni casos (la cifra de ejemplo de la señal 1 es ilustrativa)."
+    },
+    {
+      "slot": "Diciembre-A",
+      "tema": "Huella de carbono y acceso a capital: cómo gestionarla te abre financiamiento",
+      "responsable": "Miguel",
+      "fecha_generacion": "2026-12-01",
+      "fileId": "1Emrkqtzq5J0_F7Y8oAHRLzdhUeGUly9FRz5yGma-ReU",
+      "viewUrl": "https://docs.google.com/document/d/1Emrkqtzq5J0_F7Y8oAHRLzdhUeGUly9FRz5yGma-ReU/edit",
+      "slug": "huella-de-carbono-y-financiamiento-empresas",
+      "frase_clave": "huella de carbono y financiamiento",
+      "carpeta_aprobados": {
+        "id": "15bXCCTOoaahrTtbah3Zwf2Qw-WVoimD2",
+        "url": "https://drive.google.com/drive/folders/15bXCCTOoaahrTtbah3Zwf2Qw-WVoimD2"
+      },
+      "evento_calendario": "a9v8okgkao51jq1i0e16dntghg",
+      "correo_aviso": "1a231ed6b6fdda17",
+      "nota": "Generado según calendario editorial (Dic-A, resp. Miguel); siguiente_slot.mjs: código 0, rotación y calendario coinciden. validar_ficha.mjs sin errores ni avisos antes de subir. H1: 'Huella de carbono y financiamiento: cómo gestionarla te abre acceso a capital' (tema del calendario reordenado para incluir la frase clave; el Doc trae una nota por si el equipo prefiere el título original). Frase clave 'huella de carbono y financiamiento' (el calendario sugería 'huella de carbono financiamiento'). Categoría 'Estrategia y ESG', autor 'Miguel Ángel Romero Mora', servicio relacionado 'Estimación de huella de carbono' (enlazado a /servicios/estimacion). Enlaza el post de 2023 'Cómo lograr USD $1.2 millones de los inversionistas…' como caso; la nota del Doc pide a Miguel confirmar ese resumen y las condiciones vigentes de Bancóldex, Eco Crédito Sustentable y Carbon Loan. Keyword research: Ubersuggest exige login; volumen y dificultad estimados por SERP. Portada: Pexels 7108819 (Tiger Lily, misma sesión que la de Nov-B; avisado en el Doc). Subcarpeta 'Diciembre-A — Huella de carbono y financiamiento' en 5_Aprobados_para_publicar. Evento de día completo 'Miguel · Nueva Entrada de Blog' SIN invitados (@carbonbox.app). Correo a info@carbonbox.app enviado desde info@kimsa.co. No se consultó el cerebro: la entrada no menciona clientes ni casos propios más allá del enlace al post ya publicado."
     }
   ],
-  "siguiente_pendiente": "Diciembre-A",
-  "ultima_actualizacion": "2026-11-15",
+  "siguiente_pendiente": "Diciembre-B",
+  "ultima_actualizacion": "2026-12-01",
   "historial_reasignaciones": [
     {
       "fecha": "2026-10-21",
